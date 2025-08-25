@@ -1,0 +1,14 @@
+/Users/admin/Downloads/C#machine_test/ILibrary/bin/Debug/net9.0/ILibrary
+/Users/admin/Downloads/C#machine_test/ILibrary/bin/Debug/net9.0/ILibrary.deps.json
+/Users/admin/Downloads/C#machine_test/ILibrary/bin/Debug/net9.0/ILibrary.runtimeconfig.json
+/Users/admin/Downloads/C#machine_test/ILibrary/bin/Debug/net9.0/ILibrary.dll
+/Users/admin/Downloads/C#machine_test/ILibrary/bin/Debug/net9.0/ILibrary.pdb
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.AssemblyInfoInputs.cache
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.AssemblyInfo.cs
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.csproj.CoreCompileInputs.cache
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.dll
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/refint/ILibrary.dll
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.pdb
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ILibrary.genruntimeconfig.cache
+/Users/admin/Downloads/C#machine_test/ILibrary/obj/Debug/net9.0/ref/ILibrary.dll
